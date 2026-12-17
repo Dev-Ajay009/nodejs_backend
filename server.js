@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/health", (req, res) => {
-  res.json({ healthy: true });
+  res.json({ healthy: true, msg: "API is healthy" });
 });
 
 const PORT = process.env.PORT || 3000;
